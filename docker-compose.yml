@@ -1,0 +1,26 @@
+version: "3.9"
+services:
+  backend:
+    build: ./backend
+    container_name: auction-monitor-backend
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env.example
+    volumes:
+      - db-data:/app/db/
+    ports:
+      - "8000:8000"
+    depends_on:
+      - frontend
+
+  frontend:
+    build: ./frontend
+    container_name: auction-monitor-frontend
+    restart: unless-stopped
+    env_file:
+      - ./frontend/.env.example
+    ports:
+      - "3000:80"
+
+volumes:
+  db-data:

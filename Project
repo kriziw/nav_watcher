@@ -1,0 +1,37 @@
+.
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── api.py
+│   │   ├── models.py
+│   │   ├── schemas.py
+│   │   ├── db.py
+│   │   ├── scraper.py
+│   │   ├── notifier.py
+│   │   ├── config.py
+│   │   └── utils.py
+│   ├── requirements.txt
+│   ├── Dockerfile
+│   └── .env.example
+├── frontend/
+│   ├── public/
+│   │   └── index.html
+│   ├── src/
+│   │   ├── App.tsx
+│   │   ├── main.tsx
+│   │   ├── api.ts
+│   │   ├── components/
+│   │   │   ├── KeywordConfig.tsx
+│   │   │   ├── WebhookConfig.tsx
+│   │   │   ├── PollingConfig.tsx
+│   │   │   ├── HistoryTable.tsx
+│   │   │   ├── ErrorLog.tsx
+│   │   │   └── PruneConfig.tsx
+│   │   └── types.ts
+│   ├── package.json
+│   ├── tsconfig.json
+│   ├── Dockerfile
+│   └── .env.example
+├── docker-compose.yml
+├── README.md
+└── .gitignore
