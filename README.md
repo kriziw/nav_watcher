@@ -27,3 +27,6 @@ docker compose up --build
 
 - Edit code in `frontend/` and `backend/`.
 - Use `.env.example` files to set environment variables if needed.
+
+## Disclaimer
+This project is created with AI.
